@@ -7,13 +7,11 @@ contain the root `toctree` directive. -->
 # Indices and tables
 
 
-* Index
+* Entity Models
 
 
-* Module Index
+* Test
 
-
-* Search Page
 
 # PackageBdd models
 
