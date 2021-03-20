@@ -18,8 +18,8 @@
 
 ## Test
 * [Asset](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-asset)
+* [AssetCategory](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-assetCategory)
 * [Extension](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-extension)
-* [ExtensionSoftware](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-extensionSoftware)
 * [File](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-file)
 * [Project](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-project)
 * [Shot](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-shot)
