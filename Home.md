@@ -1569,6 +1569,764 @@ Update variant by id
 
 
 
+# PackageBdd UnitTest
+
+## UnitTest asset
+
+
+### class db.tests.asset.TestAsset(methodName='runTest')
+TestAsset unitTest class.
+
+
+#### assert_value(asset_test)
+Assert with test value
+
+
+* **Parameters**
+
+    **asset_test** (*assetTestObject*) – assetTest
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_asset(dbo)
+Test create_asset, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+fill tables with test datas
+
+
+* **Returns**
+
+    
+
+
+#### find_asset(dbo)
+Test find_asset, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_asset(dbo)
+Test remove_asset, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_asset(dbo)
+Test update_asset, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest assetCategory
+
+
+### class db.tests.asset_category.TestAssetCategory(methodName='runTest')
+TestAssetCategory unitTest class.
+
+
+#### assert_value(asset_category_test)
+Assert with test value
+
+
+* **Parameters**
+
+    **asset_category_test** (*assetCategoryTestObject*) – 
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_asset_category(dbo)
+Test create_asset_category, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+fill tables with test datas
+
+
+#### find_asset_category(dbo)
+test find asset_category, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_asset_category(dbo)
+Test remove_asset_category, CRUD method
+:param dbObject dbo: dbo
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_asset_category(dbo)
+Test update_asset_category, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest extension
+
+
+### class db.tests.extension.TestExtension(methodName='runTest')
+TestExtension unitTest class.
+
+
+#### assert_value(extension_test)
+Asserts with test value
+
+
+* **Parameters**
+
+    **extension_test** (*extensionObject*) – extension_test
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_extension(dbo)
+Test create_extension, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+fill tables with test datas
+
+
+#### find_extension(dbo)
+test find extension, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_extension(dbo)
+Test remove_extension, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_extension(dbo)
+Test update_extension, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest file
+
+
+### class db.tests.file.TestFile(methodName='runTest')
+TestFile unitTest class.
+
+
+#### assert_value(file_test)
+Asserts with test value
+
+
+* **Parameters**
+
+    **file_test** (*fileObject*) – file_test
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_file(dbo)
+Test create_file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas(dbo)
+fill tables with test datas
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### find_file(dbo)
+test find file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_file(dbo)
+Test remove_file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_file(dbo)
+Test update_file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest project
+
+
+### class db.tests.project.TestProject(methodName='runTest')
+TestProject unitTest class.
+
+
+#### assert_value(project_test)
+Assert with test value
+
+
+* **Parameters**
+
+    **project_test** (*projectTestObject*) – 
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+:param dbObject dbo : db
+
+
+#### create_project(dbo)
+Test create_project, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+fill tables with test data
+
+
+#### find_project(dbo)
+Test find_project, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+:param dbObject dbo : db
+
+
+#### main()
+Entry point
+
+
+#### remove_project(dbo)
+Test remove_project, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_project(dbo)
+Test update_project, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest shot
+
+
+### class db.tests.shot.TestShot(methodName='runTest')
+TestShot UnitTest class.
+
+
+#### assert_value(shot_test)
+Asserts with test value
+
+
+* **Parameters**
+
+    **shot_test** (*shotObject*) – shot_test
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_shot(dbo)
+Test create_shot, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+Fill tables with test data
+
+
+#### find_shot(dbo)
+Test find_shot, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_shot(dbo)
+Test remove_shot, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_shot(dbo)
+Test update_shot, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest software
+
+
+### class db.tests.software.TestSoftware(methodName='runTest')
+TestSoftware unitTest class.
+
+
+#### assert_value(software_test)
+Asserts with test value
+
+
+* **Parameters**
+
+    **software_test** (*softwareObject*) – software_test
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_software(dbo)
+Test create_software, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+fill tables with test datas
+
+
+#### find_software(dbo)
+test find software, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_software(dbo)
+Test remove_software, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_software(dbo)
+Test update_software, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest subtask
+
+
+### class db.tests.subtask.TestSubtask(methodName='runTest')
+TestSubTask unitTest class.
+
+
+#### assert_value(subtask_test)
+Asserts with test value
+
+
+* **Parameters**
+
+    **subtask_test** (*subtaskObject*) – subtask_test
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_subtask(dbo)
+Test create_subtask, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas(dbo)
+Fill tables with test data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### find_subtask(dbo)
+test find_subtask, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_subtask(dbo)
+Test remove_subtask, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_subtask(dbo)
+Test update_subtask, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
 ## UnitTest tagFile
 
 
