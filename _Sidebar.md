@@ -29,4 +29,4 @@
 * [TagFile](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-tagFile)
 * [Task](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-task)
 * [User](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-user)
-* [Variant](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTestentity-variant)
+* [Variant](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#UnitTest-variant)
