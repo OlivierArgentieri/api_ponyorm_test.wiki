@@ -1568,4 +1568,385 @@ Update variant by id
     (variantObject, str)
 
 
-# PackageBdd test
+
+## UnitTest tagFile
+
+
+### class db.tests.tagfile.TestTagFile(methodName='runTest')
+TestTagFile UnitTest class.
+
+
+#### assert_value(tag_file_test)
+Asserts with test value
+
+
+* **Parameters**
+
+    **tag_file_test** (*tagFileObject*) – task_test
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_tag_file(dbo)
+Test create_tag_file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+Fill tables with test data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### find_tag_file(dbo)
+test find tag_file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_tag_file(dbo)
+Test remove_tag_file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_tag_file(dbo)
+Test update_tag_file, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest task
+
+
+### class db.tests.task.TestTask(methodName='runTest')
+TestTask UnitTest class.
+
+
+#### assert_value(task_test)
+Asserts with test value
+:param taskObject task_test: task_test
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_task(dbo)
+Test create_task, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas(dbo)
+Fill tables with test data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### find_task(dbo)
+test find_task, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_task(dbo)
+Test remove_task, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_task(dbo)
+Test update_task, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest user
+
+
+### class db.tests.user.TestUser(methodName='runTest')
+Test shot class
+
+
+#### assert_value(user_test)
+Asserts with test value
+
+
+* **Parameters**
+
+    **user_test** – user object
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_user(dbo)
+Test create_user, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+Fill tables with test data
+
+
+#### find_user(dbo)
+test find user, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_user(dbo)
+Test remove_user, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_user(dbo)
+Test update_user, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+## UnitTest variant
+
+
+### class db.tests.variant.TestVariant(methodName='runTest')
+TestVariant unitTest class.
+
+
+#### assert_value(variant_test)
+Assert with test value
+
+
+* **Parameters**
+
+    **variant_test** (*variantTestObject*) – 
+
+
+
+#### static clear_structure(dbo)
+Drop each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### create_variant(dbo)
+Test create_variant, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### fill_datas()
+fill tables with test datas
+
+
+#### find_variant(dbo)
+Test find_variant, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### static generate_structure(dbo)
+Create each needed entities tables
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### main()
+Entry point
+
+
+#### remove_variant(dbo)
+Test remove_variant, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### reset(dbo)
+Execute: clear, generate_structure and fill_data
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
+
+
+
+#### update_variant(dbo)
+Test update_variant, CRUD method
+
+
+* **Parameters**
+
+    **dbo** (*dbObject*) – dbo
