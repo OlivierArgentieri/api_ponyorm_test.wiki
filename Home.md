@@ -7,10 +7,10 @@ contain the root `toctree` directive. -->
 # Indices and tables
 
 
-* Entity Models
+* [Entity Models](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#packagebdd-models)
 
 
-* Test
+* [CRUD UnitTest](https://github.com/OlivierArgentieri/api_ponyorm_test/wiki#packagebdd-unittest)
 
 
 # PackageBdd models
